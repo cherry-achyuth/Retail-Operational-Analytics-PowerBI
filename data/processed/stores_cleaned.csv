@@ -1,0 +1,6 @@
+StoreID,StoreName,StoreType,City,Region
+STR01,North Hub Flagship,Flagship,Delhi,North
+STR02,South Metro Center,Regional Center,Bengaluru,South
+STR03,East Express Depot,Warehouse Hub,Kolkata,East
+STR04,West Coast Flagship,Flagship,Mumbai,West
+STR05,Central City Store,City Express,Indore,Central

@@ -1,0 +1,25 @@
+# Environment & Secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Logs
+logs/*.log
+
+# Processed & generated temporary artifacts (keep raw/ if tracking sample data, or ignore large outputs)
+*.tmp
+*.bak
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

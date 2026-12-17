@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,SubCategory,UnitPrice,IsActive
+PROD001,Wireless Earbuds,Electronics,Audio,353.93,1
+PROD002,Bluetooth Speaker,Electronics,Accessories,211.52,1
+PROD003,USB-C Hub,Electronics,Smart Home,389.9,1
+PROD004,Mechanical Keyboard,Electronics,Peripherals,321.38,1
+PROD005,Gaming Mouse,Electronics,Audio,65.03,1
+PROD006,Smart Plug Pack,Electronics,Accessories,439.64,1
+PROD007,Webcam HD,Electronics,Smart Home,348.48,1
+PROD008,Power Bank 20000mAh,Electronics,Peripherals,359.08,1
+PROD009,Noise Cancelling Headphones,Electronics,Audio,79.45,1
+PROD010,LED Desk Monitor Bar,Electronics,Accessories,216.41,1
+PROD011,Electric Kettle,Home & Kitchen,Appliances,91.01,1
+PROD012,Non-Stick Frypan,Home & Kitchen,Cookware,204.99,1
+PROD013,Airtight Container Set,Home & Kitchen,Storage,146.99,1
+PROD014,LED Table Lamp,Home & Kitchen,Lighting,183.67,1
+PROD015,Coffee Grinder,Home & Kitchen,Appliances,105.9,1
+PROD016,Stainless Flask,Home & Kitchen,Cookware,61.58,1
+PROD017,Air Fryer Basket,Home & Kitchen,Storage,128.69,1
+PROD018,Knife Block Set,Home & Kitchen,Lighting,28.08,1
+PROD019,Induction Cooktop,Home & Kitchen,Appliances,184.66,1
+PROD020,Ceramic Dinnerware,Home & Kitchen,Cookware,144.49,1
+PROD021,Cotton Polo Shirt,Apparel,Casual,110.49,1
+PROD022,Running Shorts,Apparel,Activewear,61.25,1
+PROD023,Fleece Hoodie,Apparel,Outerwear,136.43,1
+PROD024,Canvas Sneakers,Apparel,Footwear,126.96,1
+PROD025,Denim Jacket,Apparel,Casual,112.96,1
+PROD026,Performance Socks,Apparel,Activewear,41.75,1
+PROD027,Training T-Shirt,Apparel,Outerwear,74.94,1
+PROD028,Chino Trousers,Apparel,Footwear,23.34,1
+PROD029,Windbreaker Vest,Apparel,Casual,36.82,1
+PROD030,Slip-On Loafers,Apparel,Activewear,101.33,1
+PROD031,Ergonomic Laptop Stand,Office Supplies,Stationery,136.1,1
+PROD032,Hardcover Notebook,Office Supplies,Ergonomics,174.41,1
+PROD033,Gel Pen Pack,Office Supplies,Organizers,64.04,1
+PROD034,Desk Organizer,Office Supplies,Paper,71.72,1
+PROD035,Monitor Riser,Office Supplies,Stationery,88.76,1
+PROD036,Whiteboard Marker Set,Office Supplies,Ergonomics,40.59,1
+PROD037,Mesh Chair Cushion,Office Supplies,Organizers,30.35,1
+PROD038,Document Tray,Office Supplies,Paper,89.82,1
+PROD039,Sticky Note Cube,Office Supplies,Stationery,47.03,1
+PROD040,Adjustable Footrest,Office Supplies,Ergonomics,123.21,1
+PROD041,Yoga Mat 6mm,Sports & Fitness,Yoga,76.7,1
+PROD042,Resistance Bands Set,Sports & Fitness,Strength,135.24,1
+PROD043,Adjustable Jump Rope,Sports & Fitness,Outdoor,115.64,1
+PROD044,Foam Roller,Sports & Fitness,Recovery,58.23,1
+PROD045,Dumbbell Pair 5kg,Sports & Fitness,Yoga,135.17,1
+PROD046,Insulated Gym Bottle,Sports & Fitness,Strength,131.11,1
+PROD047,Grip Training Gloves,Sports & Fitness,Outdoor,69.35,1
+PROD048,Ab Wheel Roller,Sports & Fitness,Recovery,54.67,1
+PROD049,Trekking Backpack,Sports & Fitness,Yoga,113.01,1
+PROD050,Massage Ball Set,Sports & Fitness,Strength,32.68,1

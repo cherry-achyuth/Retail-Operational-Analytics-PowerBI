@@ -1,0 +1,16 @@
+OrderID,CustomerID,ProductID,StoreID,OrderDate,PromisedDeliveryDate,DeliveryDate,OrderStatus,Quantity,UnitPrice,Discount,ShippingCost,Region,RejectionReason
+ORD99001,CUST0001,PROD001,STR01,2026-03-10,2026-03-15,2026-03-13,Delivered,0,50.0,0.0,5.0,North,Quantity must be > 0
+ORD99002,CUST0002,PROD002,STR02,2026-04-11,2026-04-16,2026-04-14,Delivered,-2,80.0,0.0,5.0,South,Quantity must be > 0; Discount exceeds gross order amount
+ORD99003,CUST0003,PROD003,STR03,2026-05-15,2026-05-20,2026-05-12,Delivered,1,120.0,0.0,8.0,East,DeliveryDate earlier than OrderDate
+ORD99004,CUST0004,PROD004,STR04,2026-06-20,2026-06-25,2026-06-18,Delivered,2,60.0,5.0,6.0,West,DeliveryDate earlier than OrderDate
+ORD99005,CUST0005,PROD005,STR05,2026-07-01,2026-07-06,,Delivered,1,95.0,0.0,6.5,Central,Delivered order missing DeliveryDate
+ORD99006,CUST0006,PROD006,STR01,2026-07-10,2026-07-15,2026-07-13,Delivered,1,40.0,55.0,5.0,North,Discount exceeds gross order amount
+ORD99007,CUST9999,PROD007,STR02,2026-08-05,2026-08-10,2026-08-08,Delivered,1,70.0,0.0,5.0,South,Unknown CustomerID
+ORD99008,CUST0008,PROD999,STR03,2026-08-12,2026-08-17,2026-08-15,Delivered,1,70.0,0.0,5.0,East,Unknown ProductID
+ORD99009,CUST0009,PROD009,STR04,2026-09-01,2026-09-06,,Unknownstatus,1,110.0,0.0,5.0,West,Invalid OrderStatus
+ORD99010,CUST0010,PROD010,STR05,,2026-09-10,,Pending,1,90.0,0.0,5.0,Central,Invalid or missing OrderDate
+ORD99011,CUST0011,PROD011,STR01,2026-09-15,2026-09-20,2026-09-18,Delivered,1,-25.0,0.0,5.0,North,UnitPrice must be >= 0; Discount exceeds gross order amount
+ORD00001,CUST0012,PROD012,STR02,2026-10-01,2026-10-06,2026-10-04,Delivered,1,45.0,0.0,5.0,South,Duplicate OrderID
+,CUST0013,PROD013,STR03,2026-10-12,2026-10-17,2026-10-15,Delivered,1,55.0,0.0,5.0,East,Missing OrderID
+ORD99012,CUST0014,PROD014,STR04,2026-11-01,2026-11-06,2026-11-03,Cancelled,1,65.0,0.0,0.0,West,Non-delivered order has DeliveryDate
+ORD99013,CUST0015,PROD015,STR05,2026-11-15,2026-11-20,2026-11-18,Delivered,2,35.0,-5.0,5.0,Central,Discount must be >= 0
